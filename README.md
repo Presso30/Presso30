@@ -7,6 +7,7 @@ Portfolio : [presso30.github.io/portfolio](https://presso30.github.io/portfolio/
 ## Projets publics
 
 - [skilltree](https://github.com/Presso30/skilltree) : un plugin open source pour Claude Code. Il relit les dépendances et l'historique git d'un projet, note chaque technologie employée et l'endroit où elle a servi, puis tient un inventaire qui permet de mettre un CV à jour à partir de preuves.
+- [presso-skills](https://github.com/Presso30/presso-skills) : les skills en français que j'utilise avec Claude Code et Antigravity, pour cadrer et livrer un projet, écrire sans tics d'IA, piloter Chrome par script et produire des séries vidéo IA.
 - [comparatif-transcription](https://github.com/Presso30/comparatif-transcription) : une réunion d'1 h 20 en anglais, avec une interprète qui traduit en français par-dessus. J'y compare Whisper, Cohere Transcribe, ElevenLabs Scribe et d'autres modèles pour savoir lequel donne le texte le plus fidèle.
 - [portfolio](https://github.com/Presso30/portfolio) : le code de mon portfolio, en Next.js avec Tailwind et Motion.
 - [analyse-matchs-football](https://github.com/Presso30/analyse-matchs-football) : un de mes premiers projets data, avec pandas et Matplotlib.
