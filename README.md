@@ -1,23 +1,26 @@
-# Hi there, I'm Peniel Toton (Presso) 👋
+# Péniel Toton (Presso)
 
-I am a **Junior Data Scientist** and **Business Automation Developer** based in Benin. I combine Applied Econometrics, Data Science, and Web Development to build intelligent automation pipelines and premium web solutions.
+En freelance, j'aide les PME et les particuliers à faire entrer l'IA dans leur activité : plateformes web, automatisations et outils pour agents IA. Je travaille depuis Abomey-Calavi, au Bénin, seul ou avec PRESSO, mon agence web, data et automatisation.
 
----
+Portfolio : [presso30.github.io/portfolio](https://presso30.github.io/portfolio/)
 
-### 💻 What I Do
-- 🧠 **Data Science & AI**: Computer Vision (ICAO photo check), NLP, LLMs, and anomaly detection (currently at ANIP).
-- ⚙️ **Data Quality & Orchestration**: Automating and testing data workflows using **Kestra**, **Soda Core**, and **SQL**.
-- 🌐 **Web Development**: Designing premium, mobile-first web interfaces and e-commerce platforms with local mobile money payment integrations.
+## Projets publics
 
----
+- [skilltree](https://github.com/Presso30/skilltree) : un plugin open source pour Claude Code. Il relit les dépendances et l'historique git d'un projet, note chaque technologie employée et l'endroit où elle a servi, puis tient un inventaire qui permet de mettre un CV à jour à partir de preuves.
+- [comparatif-transcription](https://github.com/Presso30/comparatif-transcription) : une réunion d'1 h 20 en anglais, avec une interprète qui traduit en français par-dessus. J'y compare Whisper, Cohere Transcribe, ElevenLabs Scribe et d'autres modèles pour savoir lequel donne le texte le plus fidèle.
+- [portfolio](https://github.com/Presso30/portfolio) : le code de mon portfolio, en Next.js avec Tailwind et Motion.
+- [analyse-matchs-football](https://github.com/Presso30/analyse-matchs-football) : un de mes premiers projets data, avec pandas et Matplotlib.
 
-### 🛠️ Tech Stack & Tools
-- **Languages**: Python, SQL, JavaScript, HTML/CSS, VBA
-- **Data & Machine Learning**: Pandas, NumPy, Scikit-Learn, OpenCV, Power BI, STATA, EViews
-- **DataOps & Automation**: Kestra, Soda, Docker, Git, n8n
+## Projets dont le code reste privé
 
----
+Crible, une plateforme de tests de recrutement en ligne hébergée sur Cloudflare, et les sites de deux clients de PRESSO : The Brand Ateliers (agence de communication et de tourisme) et MYSANVI (boutique d'accessoires). Le portfolio les présente.
 
-### 📬 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/peniel-toton-423a27295)
-- ✉️ Email: penieltoton51@gmail.com
+## Parcours
+
+Stagiaire Data Scientist à l'ANIP, sur le projet WURI : qualité des données du registre d'identité, contrôle de photos aux normes ICAO, correction de données assistée par LLM. Outils utilisés : Kestra, Soda, SQL, Python, Power BI.
+
+## Me contacter
+
+- penieltoton51@gmail.com
+- WhatsApp : +229 01 47 16 70 62
+- [LinkedIn](https://www.linkedin.com/in/peniel-toton-423a27295)
